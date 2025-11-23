@@ -1,0 +1,19 @@
+# Core Agent Framework (with Agent-to-Agent support)
+google-adk[a2a]>=0.4.0
+
+# Google Cloud & AI (for Vertex AI / Gemini Nano Banana)
+google-cloud-aiplatform>=1.38.0
+google-generativeai>=0.3.0
+
+# Image Processing (for the Art Director)
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# Server & Networking (for hosting your Agent and MCP clients)
+uvicorn>=0.20.0
+fastapi>=0.100.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Optional: Audio handling (if you process .wav files locally)
+scipy>=1.11.0
